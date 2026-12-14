@@ -1,4 +1,3 @@
-"""Figures for the slides. Every figure has a matching CSV table (the table view)."""
 from __future__ import annotations
 
 from pathlib import Path

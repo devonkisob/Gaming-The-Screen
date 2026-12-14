@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reproduce every result and figure in results/ (about 55 minutes; models use 2 CPU cores).
+# Reproduce every result and figure in results/ (about 50 minutes; models use 2 CPU cores).
 # Put the two PUMF files in data/ first (see README.md: Data).
 set -euo pipefail
 cd "$(dirname "$0")/.."

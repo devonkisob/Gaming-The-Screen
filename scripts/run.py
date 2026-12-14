@@ -2,7 +2,7 @@
 
 Examples
     # everything on the health survey, 5 seeds (the full run)
-    python scripts/run.py --dataset cchs --csv data/pumf_cchs.csv --exp e0 e0b e1 e2 e3
+    python scripts/run.py --dataset cchs --csv data/pumf_cchs.csv --exp e0 e0b base e1 e2 e2a e3
 
     # a fast first pass: 2 seeds, default budget only
     python scripts/run.py --dataset cchs --csv data/pumf_cchs.csv --exp e1 --quick

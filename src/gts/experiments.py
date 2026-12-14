@@ -1,4 +1,4 @@
-"""Experiments E0-E3. Each returns a tidy results table (one row per seed and setting).
+"""Experiments E0-E3b. Each returns tidy results tables (one row per seed and setting).
 
 E0   sanity check: with every self-reported answer frozen, gaming must change nothing
 E0b  check of the greedy gaming search against exhaustive search on a sample

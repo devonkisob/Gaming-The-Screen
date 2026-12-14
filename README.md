@@ -19,7 +19,7 @@ brew install libomp          # macOS only: LightGBM needs the OpenMP runtime
 bash scripts/reproduce.sh    # tests, then every experiment on all three datasets
 ```
 
-`reproduce.sh` runs the unit tests and then the experiments. It writes every result table and figure to `results/`, overwriting the copies that ship with the project. A full run takes about 55 minutes on an Apple Silicon MacBook Pro. Models use 2 CPU cores.
+`reproduce.sh` runs the unit tests and then the experiments. It writes every result table and figure to `results/`, overwriting the copies that ship with the project. A full run takes about 50 minutes on an Apple Silicon MacBook Pro (keep the computer awake: sleep pauses the run). Models use 2 CPU cores.
 
 ## Requirements
 
@@ -94,20 +94,6 @@ Each dataset has its own folder: `results/cchs/`, `results/cis/` and `results/cc
 - one raw CSV per experiment, with one row per seed and setting (`e1_models.csv`, `e3_defences.csv`, ...);
 - one summary CSV per figure, with the mean, standard deviation and 95% t-interval over 5 seeds (`fig_*.csv`);
 - the figures (`fig_*.png`).
-
-Where each slide's numbers come from:
-
-| Slide | File |
-|---|---|
-| Checks (E0, E0b, test accuracy) | `e0_sanity.csv`, `e0b_greedy_vs_exact.csv`, `base_why_ml.csv` |
-| Why ML | `fig_why_ml.csv` |
-| H1 | `fig_e1_gaming_penalty.csv` (ρ = 0.3, 10% budget); full sweep in `fig_e1_benefit_lost.csv` |
-| H2, equal costs (E2a) | `fig_e2a_who_pays.csv`, `fig_e2a_group_slots.csv`, `fig_e2a_features.csv`; raw tables `e2a_groups.csv`, `e2a_features.csv` |
-| H2, unequal costs (E2) | `fig_e2_group_slots.csv`; slot shares in `e2_groups.csv` |
-| H3 | `fig_e3_defences.csv`, `fig_e3_kappa_misspecified.csv`; paired tests and D4's flag rates in `e3_paired_vs_none.csv` |
-| D4 on all four models (income survey) | `e3b_paired_models.csv` (penalties and model-vs-model tests), `e3b_paired_vs_none.csv` |
-
-Results are deterministic: every random choice (train/test split, tie-breaking, who is strategic, tree fitting) is seeded.
 
 ## Code layout
 

@@ -1,4 +1,4 @@
-"""The four screening models (M1-M4) and three defences (D1-D3).
+"""The four screening models (M1-M4) and four defences (D1-D4).
 
 Every model exposes ``fit(X, y)`` and ``score(X)``: a higher score means the
 program thinks the applicant needs help more. The program funds the top scores.
